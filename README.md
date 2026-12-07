@@ -26,15 +26,4 @@ software-engineering-portfolio/
     └── diagrams/site-map.svg   # Site map
 ```
 
-## Preview locally
-
-Open `index.html` in a web browser. The pages use local system font fallbacks so they work without external libraries or font downloads.
-
-## Before sharing
-
-- Add only project details and examples you can describe accurately.
-- Add education or experience details only if you want to share them.
-- Review the resume and contact pages before adding personal information.
-- Review all pages in a browser at phone and desktop sizes.
-
-This project has not been published or pushed to GitHub.
+This project has been published to GitHub.
