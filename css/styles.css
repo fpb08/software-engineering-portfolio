@@ -276,6 +276,8 @@ code {
   .page-content { padding-top: 2rem; }
   
   .about-layout {
+    display: flex;
+    flex-direction: column;
     grid-template-columns: 1fr;
     gap: 25px;
   }
@@ -285,7 +287,8 @@ code {
   }
 
   .about-image img {
-    max-width: 220px;
+    width: 100%;
+    max-width: 300px;
   }
 }
 
