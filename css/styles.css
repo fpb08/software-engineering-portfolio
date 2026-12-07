@@ -159,12 +159,9 @@ h3 {
 
 /* Home page introduction layout */
 .home-hero {
-    display: grid;
-    grid-template-columns: 1.2fr 0.8fr;
-    gap: 40px;
-    align-items: center;
     padding: 45px;
     margin-bottom: 50px;
+    overflow: auto;
 }
 
 .home-hero-content {
@@ -177,14 +174,13 @@ h3 {
 }
 
 .home-hero-image {
-    text-align: right;
-    justify-self: end;
+    float: right;
+    margin: 0 0 20px 30px;
 }
 
 .home-hero-image img {
-    width: 100%;
-    max-width: 400px;
-    height: 400px;
+    width: 350px;
+    height: 350px;
     object-fit: cover;
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(23, 43, 58, 0.15);
@@ -301,24 +297,24 @@ code {
 /* Mobile homepage layout */
 @media (max-width: 48rem) {
     .home-hero {
-        grid-template-columns: 1fr;
-        gap: 30px;
         padding: 25px;
-    }
-
+  }
+    
     .home-hero h1 {
         font-size: 36px;
-    }
-
+  }
+    
     .home-hero-image {
+        float: none;
         text-align: center;
-        justify-self: center;
-    }
+        margin: 0 0 25px 0;
+  }
     
     .home-hero-image img {
+        width: 100%;
         max-width: 300px;
         height: 300px;
-    }
+  }
 }
 
 /* Skills page table styles */
@@ -392,7 +388,7 @@ tr:nth-of-type(even) td {
 
 /* Contact information card */
 .contact-details {
-    background-color: var(--color-accent);
+    background-color: #d7ebf7;
     padding: 25px;
     border-radius: 10px;
 }
@@ -407,9 +403,9 @@ tr:nth-of-type(even) td {
 
 /* Contact form card */
 .contact-form {
-    background-color: var(--color-surface);
+    background-color: #ffffff;
     padding: 30px;
-    border: 1px solid var(--color-border);
+    border: 1px solid #c7d5df;
     border-radius: 10px;
     box-shadow: 0 4px 12px rgb(23 43 58 / 8%);
 }
@@ -426,7 +422,7 @@ tr:nth-of-type(even) td {
 .contact-form textarea {
     width: 100%;
     padding: 10px;
-    border: 1px solid var(--color-border);
+    border: 1px solid #c7d5df;
     border-radius: 5px;
     font: inherit;
 }
@@ -444,14 +440,14 @@ tr:nth-of-type(even) td {
 .contact-form .form-buttons input {
     width: auto;
     padding: 10px 18px;
-    background-color: var(--color-brand-dark);
+    background-color: #0b3553;
     color: white;
     border: none;
     cursor: pointer;
 }
 
 .contact-form .form-buttons input:hover {
-    background-color: var(--color-brand);
+    background-color: #124e78;
 }
 
 /* Mobile contact layout */
