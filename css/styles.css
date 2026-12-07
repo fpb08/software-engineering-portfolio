@@ -177,7 +177,8 @@ h3 {
 }
 
 .home-hero-image {
-    text-align: center;
+    text-align: right;
+    justify-self: end;
 }
 
 .home-hero-image img {
@@ -309,6 +310,11 @@ code {
         font-size: 36px;
     }
 
+    .home-hero-image {
+        text-align: center;
+        justify-self: center;
+    }
+    
     .home-hero-image img {
         max-width: 300px;
         height: 300px;
@@ -466,8 +472,8 @@ tr:nth-of-type(even) td {
         #F3F7FA 0%,
         #D7EBF7 35%,
         #8BB9D6 70%,
-        #5B91B8 100%;
-    )
+        #5B91B8 100%
+    );
     background-repeat: no-repeat;
 }
 
