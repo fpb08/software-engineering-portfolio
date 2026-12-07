@@ -157,8 +157,47 @@ h3 {
     font-size: 40px;
 }
 
-.content-section {
-    margin: 32px 0;
+/* Home page introduction layout */
+.home-hero {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 40px;
+    align-items: center;
+    padding: 45px;
+    margin-bottom: 50px;
+}
+
+.home-hero-content {
+    max-width: 600px;
+}
+
+.home-hero h1 {
+    font-size: 46px;
+    margin-bottom: 20px;
+}
+
+.home-hero-image {
+    text-align: center;
+}
+
+.home-hero-image img {
+    width: 100%;
+    max-width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(23, 43, 58, 0.15);
+}
+
+/* Homepage section spacing */
+.home-page .content-section {
+    margin: 50px 0;
+}
+
+/* Homepage project cards */
+.home-page .card {
+    border-radius: 12px;
+    padding: 25px;
 }
 
 /* Card styles */
@@ -172,7 +211,6 @@ h3 {
     padding: 22px;
     background-color: white;
     border: 1px solid #c7d5df;
-    border-radius: 9px;
     box-shadow: 0 2px 8px rgba(23, 43, 58, 0.06);
 }
 
@@ -257,6 +295,24 @@ code {
 /* Reduced-motion media query */
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
+}
+
+/* Mobile homepage layout */
+@media (max-width: 48rem) {
+    .home-hero {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 25px;
+    }
+
+    .home-hero h1 {
+        font-size: 36px;
+    }
+
+    .home-hero-image img {
+        max-width: 300px;
+        height: 300px;
+    }
 }
 
 /* Skills page table styles */
@@ -410,8 +466,8 @@ tr:nth-of-type(even) td {
         #F3F7FA 0%,
         #D7EBF7 35%,
         #8BB9D6 70%,
-        #5B91B8 100%
-    );
+        #5B91B8 100%;
+    )
     background-repeat: no-repeat;
 }
 
